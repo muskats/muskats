@@ -9,5 +9,3 @@ Topics:
 - Kubernetes & GitOps
 - DevSecOps
 - Self-hosting
-
-Some repositories are not actively maintained and only exist as references.
